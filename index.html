@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Student Grade Calculator</title>
+    
+    <style>
+        div {
+            background-color: beige;
+            color: black;
+            border: solid ;
+            font-size: 23px;
+            text-align: center;
+            width: 500px;
+            height: 600px;
+            justify-content: center;
+            border-radius: 20px;
+            margin: 0 auto;
+            margin-bottom: 10px;
+
+        }
+
+        .div3{
+            background-color: beige;
+            font-size: 24px;
+            margin-bottom: 5px;
+            text-align: center;
+            width: 200px;
+            height: 50px;
+            border-radius: 10px;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <h1>Student Grade Calculator</h1>
+        <form>
+
+            <p>Given name:</p>
+            <input type="text" id="text1" placeholder="Enter your first name"><br>
+            <p>Surname:</p>
+            <input type="text" id="text2" placeholder="Enter your last name"><br>
+
+            <h4><strong>Enter report card results:</strong></h4>
+            <input type="text" id="text3" placeholder="Science">
+            <input type="text" id="text4" placeholder="English">
+            <input type="text" id="text5" placeholder="Math">
+            <input type="text" id="text6" placeholder="ICT">
+            <input type="text" id="text7" placeholder="PE">
+            <input type="text" id="text8" placeholder="Filipino">
+            <input type="button" py-click="sample_function" value="Calculate GWA"><br>
+
+        </form>
+    </div>
+        <div class="div3", id="output"></div>
+    </div>
+
+<py-script src="main.py"></py-script>
+
+</body>
+</html>
